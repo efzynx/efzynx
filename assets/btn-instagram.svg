@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="230" height="64" viewBox="0 0 230 64" role="img" aria-label="Instagram">
-  <rect x="2" y="2" width="226" height="60" rx="30" fill="#123332" stroke="#2a4f4c" stroke-width="2"/>
-  <g fill="none" stroke="#ff8a66" stroke-width="2.8">
+  <rect x="2" y="2" width="226" height="60" rx="30" fill="#2e2013" stroke="#6b4a2a" stroke-width="2"/>
+  <g fill="none" stroke="#f0b27a" stroke-width="2.8">
     <rect x="21" y="15" width="34" height="34" rx="10"/>
     <circle cx="38" cy="32" r="8"/>
-    <circle cx="48.5" cy="21.5" r="1.8" fill="#ff8a66" stroke="none"/>
+    <circle cx="48.5" cy="21.5" r="1.8" fill="#f0b27a" stroke="none"/>
   </g>
-  <text x="72" y="41" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="21" font-weight="600" fill="#eef4f1">Instagram</text>
+  <text x="72" y="41" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="21" font-weight="600" fill="#f7ecdc">Instagram</text>
 </svg>
