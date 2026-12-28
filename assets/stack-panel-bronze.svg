@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Stack and tools</title>
+  <desc id="desc">Languages: TypeScript, JavaScript, Go, Kotlin, Rust, Python. Web: React, Next.js, Svelte, Astro, HTML5, CSS3. Infra and tools: PostgreSQL, SQLite, Docker, Cloudflare, Linux, Git.</desc>
+  <rect x="40" y="20" width="1120" height="480" rx="30" fill="#2e2013"/>
+  <rect x="40" y="20" width="1120" height="480" rx="30" fill="none" stroke="#6b4a2a" stroke-width="2"/>
+  <text x="90" y="78" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="16" letter-spacing="4" fill="#c9a87c">ENDORSEMENTS</text>
+  <text x="88" y="118" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="38" font-weight="700" letter-spacing="2" fill="#f7ecdc">STACK &amp; TOOLS</text>
+  <text x="1110" y="104" text-anchor="end" font-family='ui-monospace, "Cascadia Mono", Consolas, monospace' font-size="16" fill="#d8bd97">ANNEX B · EFZYNX-2026</text>
+  <line x1="90" y1="140" x2="1110" y2="140" stroke="#6b4a2a" stroke-width="2"/>
+  <text x="90" y="178" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="15" font-weight="700" letter-spacing="3" fill="#cd7f32">LANGUAGES</text>
+  <g>
+    <rect x="90" y="196" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="97" y="200" width="46" height="32" rx="8" fill="#3178c6"/>
+    <text x="120" y="223" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="19" font-weight="800" fill="#ffffff">TS</text>
+    <text x="158" y="223" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">TypeScript</text>
+  </g>
+  <g>
+    <rect x="90" y="244" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="97" y="248" width="46" height="32" rx="8" fill="#f7df1e"/>
+    <text x="120" y="271" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="19" font-weight="800" fill="#1c1a17">JS</text>
+    <text x="158" y="271" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">JavaScript</text>
+  </g>
+  <g>
+    <rect x="90" y="292" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="97" y="296" width="46" height="32" rx="8" fill="#00add8"/>
+    <text x="120" y="319" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="19" font-weight="800" fill="#ffffff">GO</text>
+    <text x="158" y="319" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">Go</text>
+  </g>
+  <g>
+    <rect x="90" y="340" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="97" y="344" width="46" height="32" rx="8" fill="#7f52ff"/>
+    <text x="120" y="367" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="23" font-weight="800" fill="#ffffff">K</text>
+    <text x="158" y="367" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">Kotlin</text>
+  </g>
+  <g>
+    <rect x="90" y="388" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="97" y="392" width="46" height="32" rx="8" fill="#b7410e"/>
+    <text x="120" y="415" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="23" font-weight="800" fill="#ffffff">R</text>
+    <text x="158" y="415" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">Rust</text>
+  </g>
+  <g>
+    <rect x="90" y="436" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="97" y="440" width="46" height="32" rx="8" fill="#3776ab"/>
+    <text x="120" y="463" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="19" font-weight="800" fill="#ffd343">Py</text>
+    <text x="158" y="463" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">Python</text>
+  </g>
+  <text x="445" y="178" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="15" font-weight="700" letter-spacing="3" fill="#cd7f32">WEB</text>
+  <g>
+    <rect x="445" y="196" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="452" y="200" width="46" height="32" rx="8" fill="#20232a"/>
+    <g fill="none" stroke="#61dafb" stroke-width="1.8">
+      <circle cx="475" cy="216" r="2.4" fill="#61dafb" stroke="none"/>
+      <ellipse cx="475" cy="216" rx="13" ry="5.2"/>
+      <ellipse cx="475" cy="216" rx="13" ry="5.2" transform="rotate(60 475 216)"/>
+      <ellipse cx="475" cy="216" rx="13" ry="5.2" transform="rotate(120 475 216)"/>
+    </g>
+    <text x="513" y="223" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">React</text>
+  </g>
+  <g>
+    <rect x="445" y="244" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="452" y="248" width="46" height="32" rx="8" fill="#000000"/>
+    <text x="475" y="271" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="23" font-weight="800" fill="#ffffff">N</text>
+    <text x="513" y="271" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">Next.js</text>
+  </g>
+  <g>
+    <rect x="445" y="292" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="452" y="296" width="46" height="32" rx="8" fill="#ff3e00"/>
+    <text x="475" y="319" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="23" font-weight="800" fill="#ffffff">S</text>
+    <text x="513" y="319" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">Svelte</text>
+  </g>
+  <g>
+    <rect x="445" y="340" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="452" y="344" width="46" height="32" rx="8" fill="#bc52ee"/>
+    <text x="475" y="367" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="23" font-weight="800" fill="#ffffff">A</text>
+    <text x="513" y="367" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">Astro</text>
+  </g>
+  <g>
+    <rect x="445" y="388" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="452" y="392" width="46" height="32" rx="8" fill="#e34f26"/>
+    <text x="475" y="415" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="23" font-weight="800" fill="#ffffff">5</text>
+    <text x="513" y="415" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">HTML5</text>
+  </g>
+  <g>
+    <rect x="445" y="436" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="452" y="440" width="46" height="32" rx="8" fill="#1572b6"/>
+    <text x="475" y="463" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="23" font-weight="800" fill="#ffffff">3</text>
+    <text x="513" y="463" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">CSS3</text>
+  </g>
+  <text x="800" y="178" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="15" font-weight="700" letter-spacing="3" fill="#cd7f32">INFRA &amp; TOOLS</text>
+  <g>
+    <rect x="800" y="196" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="807" y="200" width="46" height="32" rx="8" fill="#4169e1"/>
+    <text x="830" y="223" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="19" font-weight="800" fill="#ffffff">PG</text>
+    <text x="868" y="223" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">PostgreSQL</text>
+  </g>
+  <g>
+    <rect x="800" y="244" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="807" y="248" width="46" height="32" rx="8" fill="#0f80cc"/>
+    <text x="830" y="271" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="19" font-weight="800" fill="#ffffff">SQ</text>
+    <text x="868" y="271" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">SQLite</text>
+  </g>
+  <g>
+    <rect x="800" y="292" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="807" y="296" width="46" height="32" rx="8" fill="#2496ed"/>
+    <g fill="#ffffff">
+      <rect x="819" y="303" width="7" height="6"/><rect x="827" y="303" width="7" height="6"/><rect x="835" y="303" width="7" height="6"/>
+      <rect x="823" y="296" width="7" height="6"/><rect x="831" y="296" width="7" height="6"/>
+      <path d="M816 311 H845 L840 321 Q830 325 821 320 Z"/>
+    </g>
+    <text x="868" y="319" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">Docker</text>
+  </g>
+  <g>
+    <rect x="800" y="340" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="807" y="344" width="46" height="32" rx="8" fill="#f38020"/>
+    <path d="M817 368 a8 8 0 0 1 1-15.8 A10 10 0 0 1 838 354 a7.5 7.5 0 0 1 5 14 Z" fill="#ffffff"/>
+    <text x="868" y="367" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">Cloudflare</text>
+  </g>
+  <g>
+    <rect x="800" y="388" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="807" y="392" width="46" height="32" rx="8" fill="#1c1a17"/>
+    <g>
+      <ellipse cx="830" cy="408" rx="9" ry="13" fill="#2b2b2b"/>
+      <ellipse cx="830" cy="412" rx="5.5" ry="8" fill="#ffffff"/>
+      <circle cx="826.8" cy="401" r="1.5" fill="#ffffff"/><circle cx="833.2" cy="401" r="1.5" fill="#ffffff"/>
+      <path d="M827 404.5 H833 L830 408 Z" fill="#f7df1e"/>
+      <ellipse cx="825" cy="421" rx="4.5" ry="2" fill="#f7df1e"/><ellipse cx="835" cy="421" rx="4.5" ry="2" fill="#f7df1e"/>
+    </g>
+    <text x="868" y="415" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">Linux</text>
+  </g>
+  <g>
+    <rect x="800" y="436" width="310" height="40" rx="10" fill="#43301c"/>
+    <rect x="807" y="440" width="46" height="32" rx="8" fill="#f05032"/>
+    <g fill="none" stroke="#ffffff" stroke-width="2.4">
+      <path d="M823 467 V452 Q823 445 830 445 H836"/>
+      <circle cx="823" cy="468" r="3.4" fill="#ffffff" stroke="none"/>
+      <circle cx="838" cy="445" r="3.4" fill="#ffffff" stroke="none"/>
+      <circle cx="823" cy="454" r="3.4" fill="#ffffff" stroke="none"/>
+    </g>
+    <text x="868" y="463" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#f7ecdc">Git</text>
+  </g>
+</svg>
