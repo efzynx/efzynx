@@ -11,7 +11,7 @@
 
   <text x="90" y="72" class="sans" font-size="16" letter-spacing="4" fill="#9db8b2">ABOUT THE HOLDER</text>
   <text x="88" y="112" class="sans" font-size="38" font-weight="700" letter-spacing="2" fill="#eef4f1">WHAT I DO</text>
-  <text x="1110" y="98" text-anchor="end" class="mono" font-size="16" fill="#b9cdc8">ANNEX B · EFZYNX-2026</text>
+  <text x="1110" y="98" text-anchor="end" class="mono" font-size="16" fill="#b9cdc8">ANNEX A · EFZYNX-2026</text>
   <line x1="90" y1="134" x2="1110" y2="134" stroke="#2a4f4c" stroke-width="2"/>
 
   <!-- Statement -->
