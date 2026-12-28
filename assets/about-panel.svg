@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
   <title id="title">About Fauzan</title>
-  <desc id="desc">I build web applications for clients and maintain open-source software, from a Linux desktop running CachyOS with Hyprland in Indonesia. Focus areas: music software, automation, self-hosting, and open source. Open to freelance web and app development projects; email me@efzyn.my.id is the fastest way to reach me.</desc>
+  <desc id="desc">I build web applications for clients and maintain open-source software, from a Linux desktop running CachyOS with Hyprland in Indonesia. Focus areas: web development, automation, and self-hosting. Open to freelance web and app development projects; email me@efzyn.my.id is the fastest way to reach me.</desc>
   <style>
     .sans { font-family: "Segoe UI", Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; }
@@ -25,12 +25,11 @@
 
   <g class="sans" font-size="20" font-weight="600" fill="#f7ecdc">
     <rect x="800" y="182" width="310" height="40" rx="10" fill="#43301c"/>
-    <g fill="#eda96f">
-      <ellipse cx="826" cy="211" rx="6" ry="4.6" transform="rotate(-18 826 211)"/>
-      <rect x="830.6" y="190" width="2.8" height="20"/>
-      <path d="M830.6 190 q10 1 11 9 q-5-5-11-5 Z"/>
+    <g fill="none" stroke="#eda96f" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M824 192 L814 202 L824 212"/>
+      <path d="M834 192 L844 202 L834 212"/>
     </g>
-    <text x="852" y="209">Music software</text>
+    <text x="852" y="209">Web development</text>
 
     <rect x="800" y="232" width="310" height="40" rx="10" fill="#43301c"/>
     <g fill="none" stroke="#eda96f" stroke-width="2.6">

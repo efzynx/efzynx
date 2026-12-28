@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/about-panel.svg" width="100%" alt="What I do — I build web applications for clients and maintain open-source software, from a Linux desktop running CachyOS with Hyprland in Indonesia. Focus areas: music software, automation, self-hosting. Open to freelance web and app projects; email me@efzyn.my.id is the fastest way to reach me" />
+  <img src="assets/about-panel.svg" width="100%" alt="What I do — I build web applications for clients and maintain open-source software, from a Linux desktop running CachyOS with Hyprland in Indonesia. Focus areas: web development, automation, self-hosting. Open to freelance web and app projects; email me@efzyn.my.id is the fastest way to reach me" />
 </div>
 
 <div align="center">
