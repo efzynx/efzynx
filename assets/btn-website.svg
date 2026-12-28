@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="64" viewBox="0 0 250 64" role="img" aria-label="efzyn.my.id">
+  <rect x="2" y="2" width="246" height="60" rx="30" fill="#123332" stroke="#2a4f4c" stroke-width="2"/>
+  <g fill="none" stroke="#e8a812" stroke-width="2.6">
+    <circle cx="38" cy="32" r="15"/>
+    <ellipse cx="38" cy="32" rx="7" ry="15"/>
+    <path d="M23 32 H53 M26 22 H50 M26 42 H50"/>
+  </g>
+  <text x="72" y="41" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="21" font-weight="600" fill="#eef4f1">efzyn.my.id</text>
+</svg>

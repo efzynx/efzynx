@@ -3,25 +3,22 @@
 </div>
 
 <div align="center">
-
-[efzyn.my.id](https://www.efzyn.my.id) ·
-[me@efzyn.my.id](mailto:me@efzyn.my.id) ·
-[LinkedIn](https://www.linkedin.com/in/efzyn/) ·
-[Instagram](https://www.instagram.com/efzyn_/)
-
+  <a href="https://www.efzyn.my.id"><img src="assets/btn-website.svg" height="44" alt="efzyn.my.id" /></a>
+  <a href="mailto:me@efzyn.my.id"><img src="assets/btn-email.svg" height="44" alt="me@efzyn.my.id" /></a>
+  <a href="https://www.linkedin.com/in/efzyn/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/efzyn_/"><img src="assets/btn-instagram.svg" height="44" alt="Instagram" /></a>
 </div>
 
 I build web applications for clients and maintain open-source software, from a Linux
-desktop running CachyOS with Hyprland. My stack spans TypeScript, Go, Kotlin, Rust, and
-Python on the language side, and React, Next.js, Svelte, and Astro on the web side, with
-PostgreSQL, Docker, and Cloudflare underneath. Interested in music software, automation,
-and self-hosting.
+desktop running CachyOS with Hyprland. Interested in music software, automation, and
+self-hosting.
 
 Open to freelance web and app development projects — email is the fastest way to reach me.
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=efzynx&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=false&disable_animations=false&theme=dracula&locale=en&hide_border=true" height="150" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=efzynx&locale=en&mode=weekly&theme=dracula&hide_border=true&border_radius=5" height="150" alt="Contribution streak" />
+  <img src="assets/stack-panel.svg" width="100%" alt="Stack and tools — Languages: TypeScript, JavaScript, Go, Kotlin, Rust, Python. Web: React, Next.js, Svelte, Astro, HTML5, CSS3. Infra and tools: PostgreSQL, SQLite, Docker, Cloudflare, Linux, Git" />
 </div>
 
-<img src="https://raw.githubusercontent.com/efzynx/efzynx/output/snake.svg" alt="Contribution snake animation" />
+<div align="center">
+  <img src="assets/footer-strip.svg" width="100%" alt="Building since 2021, based in Indonesia, open to freelance projects" />
+</div>
